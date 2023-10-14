@@ -14,6 +14,7 @@ function CopyButton({ children, title, value, duration=3000, forwardedRef, ...pr
 	  }
 
 	const handleClick = (event) => {
+		event.preventDefault();
 		copyChild(event);
 		setOpen(true);
 	};

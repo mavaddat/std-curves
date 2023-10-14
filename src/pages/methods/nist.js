@@ -59,21 +59,21 @@ export default ({data, location}) => {
   \\end{algorithm}`;
   return (
     <Entry data={data} location={location} title={"NIST"}>
-      <Styled.h2>NIST</Styled.h2>
+      <Styled.H2>NIST</Styled.H2>
       <Styled.p>
         The NIST <b>FIPS 186-4</b> <Link to="#fips-186-4">[1]</Link> standard defines recommended curves for use in ECDSA
         and a verifiably random method for generating them in appendices <i>D.5</i> and <i>D.7</i>. The curves are presented
         in the <Link to={"/nist/"}>NIST</Link> category.
       </Styled.p>
-      <Styled.h3>Generating <InlineMath>{`\\mathbb{F}_p`}</InlineMath> curves</Styled.h3>
+      <Styled.H3>Generating <InlineMath>{`\\mathbb{F}_p`}</InlineMath> curves</Styled.H3>
       <pre>
         <Pseudocode code={fpCode} options={{lineNumber: true, noEnd: true, captionCount: 0}}/>
       </pre>
-      <Styled.h3>Generating <InlineMath>{`\\mathbb{F}_{2^m}`}</InlineMath> curves</Styled.h3>
+      <Styled.H3>Generating <InlineMath>{`\\mathbb{F}_{2^m}`}</InlineMath> curves</Styled.H3>
       <pre>
         <Pseudocode code={f2mCode} options={{lineNumber: true, noEnd: true, captionCount: 1}}/>
       </pre>
-      <Styled.h4>References</Styled.h4>
+      <Styled.H4>References</Styled.H4>
       <ol>
         <li id="fips-186-4">National Institute of Standards and Technology: <Link to="https://csrc.nist.gov/publications/detail/fips/186/4/final">FIPS 186-4 - Digital Signature Standard (DSS)</Link></li>
       </ol>

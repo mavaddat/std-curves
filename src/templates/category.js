@@ -35,7 +35,7 @@ export default ({ data, location, pageContext }) => {
   let dir = data.category.parent.parent.relativeDirectory;
   return (
     <Entry location={location} title={pageContext.name}>
-      <Styled.h3>{pageContext.name}</Styled.h3>
+      <Styled.H3>{pageContext.name}</Styled.H3>
       <ReactMarkdown source={data.category.desc} renderers={{link: Link}}/>
       <ul>
       {data.category.children.map((curve, i) => <li key={i}><Link to={"/" + path.join(dir, curve.name)}>{curve.name}</Link></li>)}

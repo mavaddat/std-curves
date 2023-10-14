@@ -6,7 +6,7 @@ import theme from '../codeTheme';
 function CodeBlock({code, language}) {
   return <Highlight {...defaultProps} theme={theme} code={code} language={language}>
     {({ className, style, tokens, getLineProps, getTokenProps }) => (
-      <Styled.pre className={className} style={style}>
+      <Styled.Pre className={className} style={style}>
         {tokens.map((line, i) => (
           <div {...getLineProps({ line, key: i })}>
             {line.map((token, key) => (
@@ -14,7 +14,7 @@ function CodeBlock({code, language}) {
             ))}
           </div>
         ))}
-      </Styled.pre>
+      </Styled.Pre>
     )}
   </Highlight>
 }

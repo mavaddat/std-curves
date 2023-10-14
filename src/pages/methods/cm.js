@@ -7,7 +7,7 @@ import { jsx, Styled } from "theme-ui"
 export default ({data, location}) => {
   return (
     <Entry data={data} location={location} title={"CM"}>
-      <Styled.h2>Complex multiplication</Styled.h2>
+      <Styled.H2>Complex multiplication</Styled.H2>
       <Styled.p>
         Complex multiplication (CM) is a method which utilizes class field theory in order to generate curves with a prescribed order. Namely, if  
       </Styled.p> 
@@ -31,7 +31,7 @@ export default ({data, location}) => {
      which means its ring of endomorphisms can be efficiently constructed. Apart from a slight speed-up of scalar multiplication, 
      it is not known whether this significantly impacts security, but such curves certainly cannot be considered random.
      </Styled.p>
-	  <Styled.h4>References</Styled.h4>
+	  <Styled.H4>References</Styled.H4>
 	  <ul>
 	  	<li><Link to="https://crypto.stanford.edu/pbc/notes/ep/cm.html">Stanford crypto notes</Link></li>
 	  	<li>Andrew Sutherland: <Link to="https://arxiv.org/pdf/0903.2785.pdf">Computing Hilbert class polynomials with the Chinese remainder theorem</Link></li>

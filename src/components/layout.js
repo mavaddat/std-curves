@@ -16,7 +16,7 @@ function Layout({ children, location }) {
   const { theme } = useThemeUI()
 
   return (
-    <Styled.root sx={{ variant: 'layout.root' }}>
+    <Styled.Root sx={{ variant: 'layout.Root' }}>
       <Helmet meta={[{ name: 'theme-color', content: theme.colors.primary }]} />
 
       <Global styles={css({ variant: 'layout.global' })} />
@@ -59,7 +59,7 @@ function Layout({ children, location }) {
         </a>
         <Footer />
       </div>
-    </Styled.root>
+    </Styled.Root>
   )
 }
 

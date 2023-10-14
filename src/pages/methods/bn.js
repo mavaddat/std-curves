@@ -39,7 +39,7 @@ export default ({data, location}) => {
         return 6 * z^2 + 1`;
   return (
     <Entry data={data} location={location} title={"BN"}>
-      <Styled.h2>Barreto-Naehrig curves</Styled.h2>
+      <Styled.H2>Barreto-Naehrig curves</Styled.H2>
       <Styled.p>
         A class of pairing-friendly curves with embedding degree <InlineMath>k = 12</InlineMath>.
         Given an integer <InlineMath>{`z \\in \\mathbb{N}`}</InlineMath> the BN curve with embedding degree <InlineMath>12</InlineMath> can 
@@ -69,7 +69,7 @@ export default ({data, location}) => {
         The following SageMath code generates BN curves with embedding degree <InlineMath>12</InlineMath>.
       </Styled.p>
       <CodeBlock code={bnCode} language="python"/>
-	  <Styled.h4>References</Styled.h4>
+	  <Styled.H4>References</Styled.H4>
 	  <ul>
 	  	<li>Paulo S. L. M. Barreto, Michael Naehrig: <Link to="https://www.cryptojedi.org/papers/pfcpo.pdf">Pairing-Friendly Elliptic Curves of Prime Order</Link></li>
 	  	<li>Geovandro C. C. F. Pereira, Marcos A. Simplício Jr., Michael Naehrig, Paulo S. L. M. Barreto: <Link to="https://eprint.iacr.org/2010/429.pdf">A Family of Implementation-Friendly BN Elliptic Curves</Link></li>

@@ -58,21 +58,21 @@ export default ({data, location}) => {
   \\end{algorithm}`;
   return (
     <Entry data={data} location={location} title={"X962"}>
-      <Styled.h2>ANSI X9.62</Styled.h2>
+      <Styled.H2>ANSI X9.62</Styled.H2>
       <Styled.p>
         The <b>ANSI X9.62</b> <Link to="#ansi-x962">[1]</Link> standard published by the American National Standards Institute provides a way of
         generating verifiably random elliptic curves in its appendices <i>A.3.3.1</i> and <i>A.3.3.2</i>. The curves are presented
         in the <Link to={"/x962/"}>ANSI X9.62</Link> category.
       </Styled.p>
-      <Styled.h3>Generating <InlineMath>{`\\mathbb{F}_p`}</InlineMath> curves</Styled.h3>
+      <Styled.H3>Generating <InlineMath>{`\\mathbb{F}_p`}</InlineMath> curves</Styled.H3>
       <pre>
         <Pseudocode code={fpCode} options={{lineNumber: true, noEnd: true, captionCount: 0}}/>
       </pre>
-      <Styled.h3>Generating <InlineMath>{`\\mathbb{F}_{2^m}`}</InlineMath> curves</Styled.h3>
+      <Styled.H3>Generating <InlineMath>{`\\mathbb{F}_{2^m}`}</InlineMath> curves</Styled.H3>
       <pre>
         <Pseudocode code={f2mCode} options={{lineNumber: true, noEnd: true, captionCount: 1}}/>
       </pre>
-      <Styled.h4>References</Styled.h4>
+      <Styled.H4>References</Styled.H4>
       <ol>
         <li id="ansi-x962">Accredited Standards Committee X9 : <Link to="https://webstore.ansi.org/standards/ascx9/ansix9621998">Public Key Cryptography For The Financial Services Industry : The Elliptic Curve Digital Signature Algorithm (ECDSA)</Link></li>
       </ol>

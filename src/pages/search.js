@@ -15,7 +15,7 @@ export const query = graphql`
 export default ({ data, location }) => {
   return (
     <Entry data={data} location={location} title={"Search"}>
-		<Styled.h3>Search by curve name:</Styled.h3>
+		<Styled.H3>Search by curve name:</Styled.H3>
 		<Search searchIndex={data.siteSearchIndex.index} />	
     </Entry>
   )

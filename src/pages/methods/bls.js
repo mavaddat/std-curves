@@ -53,9 +53,9 @@ class BLS24(BLS):
         return z + 1`;
   return (
     <Entry data={data} location={location} title={"BLS"}>
-      <Styled.h2>Barreto-Lynn-Scott curves</Styled.h2>
+      <Styled.H2>Barreto-Lynn-Scott curves</Styled.H2>
       <Styled.p>A class of pairing-friendly curves with embedding degree <InlineMath>{`k \\in \\{12, 24\\}`}</InlineMath>.</Styled.p>
-      <Styled.h3>BLS12</Styled.h3>
+      <Styled.H3>BLS12</Styled.H3>
 
       <Styled.p>
         Given an integer <InlineMath>{`z \\in \\mathbb{N}`}</InlineMath> the BLS curve with embedding degree <InlineMath>12</InlineMath> can 
@@ -69,7 +69,7 @@ class BLS24(BLS):
           t(z) &= z + 1
           \\end{aligned}`}
       </BlockMath>
-      <Styled.h3>BLS24</Styled.h3>
+      <Styled.H3>BLS24</Styled.H3>
       <Styled.p>
         Given an integer <InlineMath>{`z \\in \\mathbb{N}`}</InlineMath> the BLS curve with embedding degree <InlineMath>24</InlineMath> can 
         be constructed over a prime field <InlineMath>{`\\mathbb{F}_p`}</InlineMath> with the number of points <InlineMath>r</InlineMath> and 
@@ -99,7 +99,7 @@ class BLS24(BLS):
       </Styled.p>
 	    <CodeBlock code={blsCode} language="python"/>
 	  
-  	  <Styled.h4>References</Styled.h4>
+  	  <Styled.H4>References</Styled.H4>
 	  <ul>
 	  	<li>Paulo S. L. M. Barreto, Ben Lynn, Michael Scott: <Link to="https://eprint.iacr.org/2002/088.pdf">Constructing Elliptic Curves with Prescribed Embedding Degrees</Link></li>
 	  	<li>Diego F. Aranha, Laura Fuentes-Castaneda, Edward Knapp, Alfred Menezes, Francisco Rodríguez-Henríquez: <Link to="https://eprint.iacr.org/2012/232.pdf">Implementing Pairings at the 192-bit Security Level</Link></li>

@@ -74,7 +74,7 @@ export default ({data, location}) => {
         are correct, however mistakes could have happened on data import and thus double-checking
         with the source document is recommended. The database currently contains <b>{allCurves}</b> curves, out of which <b>{uniqueCurves}</b> are unique.
       </Styled.p>
-      <Styled.h4>Authors</Styled.h4>
+      <Styled.H4>Authors</Styled.H4>
       <ul>
         <li>Jan Jancar</li>
         <li>Vladimir Sedlacek</li>

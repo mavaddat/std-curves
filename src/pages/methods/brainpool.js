@@ -97,9 +97,9 @@ export default ({data, location}) => {
   \\end{algorithm}`;
   return (
     <Entry data={data} location={location} title={"Brainpool"}>
-      <Styled.h2>Brainpool</Styled.h2>
+      <Styled.H2>Brainpool</Styled.H2>
 
-      <Styled.h3>Technical requirements</Styled.h3>
+      <Styled.H3>Technical requirements</Styled.H3>
       <ul>
         <li>For each of the bit-lengths <InlineMath>160, 192, 224, 256, 320, 384, 512</InlineMath> one curve shall be proposed.</li>
         <li>The base field size <InlineMath>p</InlineMath> should be congruent to <InlineMath>{`3 \\mod 4`}</InlineMath>.</li>
@@ -108,7 +108,7 @@ export default ({data, location}) => {
         <li>The order of the curve <InlineMath>{`\\lvert \\mathcal{E}(\\mathbb{F}_p) \\rvert`}</InlineMath> should be smaller than the size of the base field <InlineMath>p</InlineMath>.</li>
         <li>The curve coefficient <InlineMath>B</InlineMath> should be non-square in <InlineMath>{`\\mathbb{F}_p`}</InlineMath>.</li>
       </ul>
-      <Styled.h3>Security requirements</Styled.h3>
+      <Styled.H3>Security requirements</Styled.H3>
       <ul>
         <li>The embedding degree <InlineMath>{`l = \\min\\{t \\vert q \\text{divides} p^t - 1 \\}`}</InlineMath> should be large, where <InlineMath>q</InlineMath> is the order
         of the basepoint and <InlineMath>p</InlineMath> the size of the base field. Specifically, <InlineMath>{`(q - 1) / l < 100`}</InlineMath>.</li>
@@ -117,14 +117,14 @@ export default ({data, location}) => {
         <li>The group order <InlineMath>{`\\lvert \\mathcal{E}(\\mathbb{F}_p) \\rvert`}</InlineMath> should be a prime number <InlineMath>q</InlineMath>.</li>
       </ul>
 
-      <Styled.h3>Original method</Styled.h3>
+      <Styled.H3>Original method</Styled.H3>
       Brainpool published their method of generating verifiably random curves in the <b>ECC Brainpool Standard Curves and Curve Generation</b> <Link to="#brainpool-std">[1]</Link> document,
       along with generated domain parameters claimed to be generated using the presented method and seeds.
       However, the presented <Link to={"/brainpool/"}>curves</Link> were (with the exception of the 512-bit curves) <b>not</b> generated
       using the presented method, as they have properties that can not result from the presented method of generating curves.
       See the <b>BADA55 paper</b> <Link to="bada55-brainpool">[3]</Link> for more information.
 
-      <Styled.h3>RFC 5639 method</Styled.h3>
+      <Styled.H3>RFC 5639 method</Styled.H3>
       Brainpool published an RFC with their fixed method of generating verifiably random curves and generated curves in <b>RFC 5639</b> <Link to="#rfc-5639">[2]</Link>,
       which matches the generated curves and seeds.
 
@@ -132,16 +132,16 @@ export default ({data, location}) => {
         <Pseudocode code={rfcCodeCommon} options={{lineNumber: true, noEnd: true, captionCount: 0}}/>
       </pre>
 
-      <Styled.h4>Generating primes</Styled.h4>
+      <Styled.H4>Generating primes</Styled.H4>
       <pre>
         <Pseudocode code={rfcCodePrimes} options={{lineNumber: true, noEnd: true, captionCount: 1}}/>
       </pre>
 
-      <Styled.h4>Generating curves</Styled.h4>
+      <Styled.H4>Generating curves</Styled.H4>
       <pre>
         <Pseudocode code={rfcCodeCurves} options={{lineNumber: true, noEnd: true, captionCount: 2}}/>
       </pre>
-      <Styled.h4>References</Styled.h4>
+      <Styled.H4>References</Styled.H4>
       <ol>
         <li id="brainpool-std">Manfred Lochter: <Link to="http://www.ecc-brainpool.org/download/Domain-parameters.pdf">ECC Brainpool Standard Curves and Curve Generation v. 1.0</Link>, <Link to="https://web.archive.org/web/20170921224120/http://www.ecc-brainpool.org/download/Domain-parameters.pdf">[archive]</Link></li>
         <li id="rfc-5639">Manfred Lochter, Johannes Merkle: <Link to="https://tools.ietf.org/html/rfc5639">Elliptic Curve Cryptography (ECC) Brainpool Standard

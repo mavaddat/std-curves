@@ -5,7 +5,7 @@ import { Styled } from "theme-ui"
 export default ({data, location}) => {
   return (
     <Entry data={data} location={location} title={"404 Not Found"}>
-      <Styled.h2>404 Not Found</Styled.h2>
+      <Styled.H2>404 Not Found</Styled.H2>
       <Styled.p>The page you are looking for was not found.</Styled.p>
     </Entry>
   )

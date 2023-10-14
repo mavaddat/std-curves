@@ -10,7 +10,7 @@ function CopyButton({ children, title, value, duration=3000, forwardedRef, ...pr
 	const copyChild = (event) => {
 		event.currentTarget.children[0].children[0].select();
 		event.currentTarget.children[0].children[0].setSelectionRange(0, 99999);
-		document.execCommand("copy");
+		navigator.clipboard.writeText(value);
 	  }
 
 	const handleClick = (event) => {

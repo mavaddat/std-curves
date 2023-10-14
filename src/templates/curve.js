@@ -107,7 +107,7 @@ export const query = graphql`
 function copyChild(event) {
   event.currentTarget.children[0].select();
   event.currentTarget.children[0].setSelectionRange(0, 99999);
-  document.execCommand("copy")
+  navigator.clipboard.writeText(value);
 }
 
 function CurveTable(paramNames, paramTitles, params) {

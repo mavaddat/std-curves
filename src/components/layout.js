@@ -1,6 +1,6 @@
 /** @jsx jsx */
+import * as React from "react"
 import { Global } from '@emotion/core'
-import { Helmet } from 'react-helmet'
 import { css, jsx, Styled, useThemeUI } from 'theme-ui'
 import useSidebar from '../hooks/useSidebar'
 import Footer from './Footer'
@@ -17,7 +17,6 @@ function Layout({ children, location }) {
 
   return (
     <Styled.Root sx={{ variant: 'layout.Root' }}>
-      <Helmet meta={[{ name: 'theme-color', content: theme.colors.primary }]} />
 
       <Global styles={css({ variant: 'layout.global' })} />
 
@@ -64,3 +63,10 @@ function Layout({ children, location }) {
 }
 
 export default Layout
+
+export function Head() {
+  const { theme } = useThemeUI()
+  return (
+      <meta name="theme-color" content={theme.colors.primary} />
+  )
+}

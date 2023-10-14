@@ -64,7 +64,6 @@ module.exports = {
         filter: (node, _getNode) => node.internal.type === "Curve"
       }
     },
-    `gatsby-plugin-react-helmet`,
     `gatsby-plugin-theme-ui` 
   ]
 }

@@ -1,5 +1,4 @@
 import React from 'react'
-import { Helmet } from 'react-helmet'
 import { useStaticQuery, graphql } from 'gatsby'
 
 function SEO({ description, lang = `en`, meta = [], keywords = [], title }) {
@@ -20,27 +19,22 @@ function SEO({ description, lang = `en`, meta = [], keywords = [], title }) {
   const metaDescription = description || site.siteMetadata.description
 
   return (
-    <Helmet
-      htmlAttributes={{ lang }}
-      title={title}
-      titleTemplate={`%s | ${site.siteMetadata.title}`}
-      defaultTitle={site.siteMetadata.title}
-      meta={[
-        { name: `description`, content: metaDescription },
-        { property: `og:title`, content: title },
-        { property: `og:description`, content: metaDescription },
-        { property: `og:type`, content: `article` },
-        { name: `twitter:card`, content: `summary` },
-        { name: `twitter:creator`, content: `@${site.siteMetadata.author}` }
-      ].concat(
-        [
-          ...meta,
-          keywords.length
-            ? { name: `keywords`, content: keywords.join(`, `) }
-            : null
-        ].filter(Boolean)
-      )}
-    />
+    <Head>
+      <html lang={lang} />
+      <title>{title}</title>
+      <meta name="description" content={metaDescription} />
+      <meta name="og:title" content={title} />
+      <meta name="og:description" content={metaDescription} />
+      <meta name="og:type" content="website" />
+      <meta name="twitter:card" content="summary" />
+      <meta name="twitter:creator" content={site.siteMetadata.author} />
+      <meta name="twitter:title" content={title} />
+      <meta name="twitter:description" content={metaDescription} />
+      {keywords.length > 0 && <meta name="keywords" content={keywords.join(`, `)} />}
+      {meta.map((m) => (
+        <meta key={m.name} name={m.name} content={m.content} />
+      ))}
+    </Head>
   )
 }
 

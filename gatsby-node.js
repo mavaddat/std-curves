@@ -102,7 +102,7 @@ exports.onCreateNode = ({ node, actions, getNode, createNodeId, createContentDig
         description: `Curve`
       }
     });
-    createParentChildLink({parent: getNode(catId), child: getNode(curveId)});
+    createParentChildLink({ parent: getNode(catId), child: getNode(curveId) });
   });
 }
 

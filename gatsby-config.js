@@ -61,7 +61,7 @@ module.exports = {
             type: node => "curve"
           }
         },
-        filter: (node, getNode) => node.internal.type === "Curve"
+        filter: (node, _getNode) => node.internal.type === "Curve"
       }
     },
     `gatsby-plugin-react-helmet`,
